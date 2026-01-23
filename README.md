@@ -1,107 +1,32 @@
-# Online Retail Customer & Revenue Analysis
+# Online Retail RFM Analysis & Business Insights
 
-## 📌 Project Overview
-This project analyzes online retail transaction data to understand customer behavior, revenue trends, return losses, and customer segmentation using RFM analysis.  
-The goal is to derive business insights and present them through an interactive Power BI dashboard.
+## Project Overview
+This project analyzes online retail transaction data (2010–2011) to understand customer behavior, revenue patterns, and return impact using RFM (Recency, Frequency, Monetary) analysis. The objective is to segment customers, identify high-value groups, and generate actionable business insights supported by Power BI dashboards.
 
----
+## Problem Statement
+Retail businesses often struggle to identify valuable customers, optimize retention strategies, and control revenue loss due to returns. This project addresses these challenges by combining customer segmentation with revenue and return analysis.
 
-## 📂 Dataset
-- Source: Online Retail Dataset
-- Data includes:
-  - Customer transactions
-  - Invoice dates
-  - Quantity and unit price
-  - Country information
+## Key Analysis
+- Data cleaning and preprocessing of transactional data
+- Customer-level aggregation and RFM scoring
+- Customer segmentation (VIPs, Loyal, Needs Attention, At Risk)
+- Revenue trend and country-wise contribution analysis
+- Return loss analysis and business impact assessment
 
----
-
-## 🧹 Data Cleaning & Preparation
-The following steps were performed using Python:
-- Removed duplicate records
-- Handled missing customer IDs
-- Removed invalid unit prices
-- Created revenue column (`quantity × unit price`)
-- Identified returned transactions (negative quantities)
-- Converted invoice dates to proper datetime format
-
----
-
-## 📊 Exploratory Data Analysis (EDA)
-Key analyses performed:
-- Monthly revenue trend analysis (2011)
-- Country-wise revenue contribution
-- Return loss analysis
-- Top customers by total revenue
-- Customer lifetime calculation
-
----
-
-## 🧠 RFM Customer Segmentation
-Customers were segmented using **RFM Analysis**:
-- **Recency**: Days since last purchase
-- **Frequency**: Number of purchases
-- **Monetary**: Total revenue generated
-
-Customers were categorized into:
-- VIPs
-- Loyal Customers
-- Needs Attention
-- At Risk
-
----
-
-## 📈 Power BI Dashboard
-The Power BI dashboard includes:
-
-### Page 1: Revenue Overview
-- Net Revenue
-- Total Customers
-- Total Orders
-- Return Loss
-- Monthly Revenue Trend
-- Country-wise Revenue Distribution
-
-### Page 2: Customer Segmentation
-- Customer distribution by RFM segment
-- Revenue contribution by customer segment
-- Average revenue per customer by segment
-- Interactive slicers (Country, Customer Segment)
-
----
-
-## 💡 Key Insights
-- VIP customers contribute the majority of total revenue despite being fewer in number.
-- United Kingdom is the dominant revenue-generating country.
-- Returned orders result in significant revenue loss.
-- The final month shows a revenue drop due to partial data availability.
-
----
-
-## 🧾 Business Recommendations
-- Focus retention strategies on VIP and Loyal customers.
-- Create re-engagement campaigns for At Risk customers.
-- Reduce return rates by analyzing return-heavy products.
-- Expand high-performing product lines in top revenue countries.
-
----
-
-## 🛠 Tools & Technologies
-- Python (Pandas, Matplotlib, Seaborn)
+## Tools & Technologies
+- Python (Pandas, NumPy)
+- Jupyter Notebook
 - Power BI
-- VS Code
-- GitHub
+- Git & GitHub
 
----
+## Dashboards
+Interactive dashboards were created in Power BI to visualize revenue trends, customer segments, and business insights. Dashboard images are available in the `power/` folder.
 
-## 📁 Project Files
-- `Data cleaning.ipynb` – Data preprocessing and analysis
-- `cleaned_data.csv` – Cleaned dataset
-- `daily_revenue.csv` – Daily revenue summary
-- `rfm_segments.csv` – RFM segmentation results
-- `Online_Retail_RFM_Dashboard.pbix` – Power BI dashboard
+## Business Insights
+- VIP customers contribute the majority of total revenue despite being a smaller segment.
+- Loyal and Needs Attention customers show strong potential for conversion to VIPs.
+- Returns contribute significantly to revenue loss, indicating opportunities for process optimization.
+- Revenue is highly concentrated in a few key countries.
 
----
-
-## 📌 Author
-Dhanu Sh
+## Conclusion
+This project demonstrates an end-to-end analytics workflow, combining data processing, customer segmentation, and business-focused visualization to support data-driven decision-making.
